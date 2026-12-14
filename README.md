@@ -122,8 +122,6 @@ Issue QR-encoded bus tickets, print receipts via Bluetooth thermal printers, man
 
 [![Download Conductor App APK](https://img.shields.io/badge/Download-Conductor--App--v1.0.0.apk-02569B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/download/v1.0.0/Conductor-App-v1.0.0.apk)
 
-> **All Releases:** Browse release notes, previous builds, and future updates on the [GitHub Releases](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases) page (current release: [`v1.0.0`](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)).
-
 ---
 
 ## Technology Stack
