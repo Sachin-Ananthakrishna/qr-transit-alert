@@ -105,6 +105,27 @@ The Conductor App streamlines ticket issuance, route configuration, and real-tim
 
 ---
 
+## Download the Applications
+
+Pre-built Android APK releases are available on GitHub for quick installation and testing without building from source.
+
+[![GitHub Release](https://img.shields.io/github/v/release/Sachin-Ananthakrishna/qr-transit-alert?style=for-the-badge&logo=github&label=Latest%20Release)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
+[![Platform](https://img.shields.io/badge/Platform-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
+
+### 1. Passenger App (`v1.0.0`)
+Scan QR tickets, view your digital ticket and live GPS route on OpenStreetMap, and receive repeating 30-second proximity alerts within 1 km of your destination stop.
+
+[![Download Passenger App APK](https://img.shields.io/badge/Download-Passenger--App--v1.0.0.apk-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/download/v1.0.0/Passenger-App-v1.0.0.apk)
+
+### 2. Conductor App (`v1.0.0`)
+Issue QR-encoded bus tickets, print receipts via Bluetooth thermal printers, manage routes and stops, and monitor real-time passenger exit and missed-stop alerts.
+
+[![Download Conductor App APK](https://img.shields.io/badge/Download-Conductor--App--v1.0.0.apk-02569B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/download/v1.0.0/Conductor-App-v1.0.0.apk)
+
+> **All Releases:** Browse release notes, previous builds, and future updates on the [GitHub Releases](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases) page (current release: [`v1.0.0`](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)).
+
+---
+
 ## Technology Stack
 
 ### Core & State Management
@@ -216,7 +237,6 @@ This project is part of the published research work:
 > **Publication:** Indiana Journal of Multidisciplinary Research, Volume 6, Issue 4 (2026).  
 > **DOI:** [https://doi.org/10.5281/zenodo.21623415](https://doi.org/10.5281/zenodo.21623415)
 
-[![Read Paper](https://img.shields.io/badge/Read%20Published%20Paper-Indiana%20Journal%20of%20Multidisciplinary%20Research-1f425f?style=for-the-badge)](https://doi.org/10.5281/zenodo.21623415)
 [![Zenodo DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21623415-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.21623415)
 
 ---
