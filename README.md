@@ -107,7 +107,7 @@ The Conductor App streamlines ticket issuance, route configuration, and real-tim
 
 ## Download the Applications
 
-Pre-built Android APK releases are available on GitHub for quick installation and testing without building from source.
+Pre-built Android APK releases are available on GitHub for quick installation without building from source.
 
 [![GitHub Release](https://img.shields.io/github/v/release/Sachin-Ananthakrishna/qr-transit-alert?style=for-the-badge&logo=github&label=Latest%20Release)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
 [![Platform](https://img.shields.io/badge/Platform-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
@@ -139,8 +139,7 @@ Issue QR-encoded bus tickets, print receipts via Bluetooth thermal printers, man
 ### Maps, Location & Routing
 [![OpenStreetMap](https://img.shields.io/badge/Maps-OpenStreetMap%20(flutter__map)-7EBC6F?style=flat-square&logo=openstreetmap&logoColor=white)](https://www.openstreetmap.org/)
 [![Geolocator](https://img.shields.io/badge/GPS-Geolocator-4285F4?style=flat-square&logo=googlemaps&logoColor=white)](https://pub.dev/packages/geolocator)
-[![LatLong2](https://img.shields.io/badge/Geo-LatLong2-2E7D32?style=flat-square)](https://pub.dev/packages/latlong2)
-[![OSRM](https://img.shields.io/badge/Routing-OSRM%20%2F%20Polyline-00897B?style=flat-square)](https://project-osrm.org/)
+[![OSRM](https://img.shields.io/badge/Routing-OSRM-00897B?style=flat-square)](https://project-osrm.org/)
 
 ### QR Code, Printing & Notifications
 [![QR Flutter](https://img.shields.io/badge/QR%20Generator-qr__flutter-000000?style=flat-square&logo=qrcode&logoColor=white)](https://pub.dev/packages/qr_flutter)
