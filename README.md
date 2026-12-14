@@ -109,7 +109,7 @@ The Conductor App streamlines ticket issuance, route configuration, and real-tim
 
 Pre-built Android APK releases are available on GitHub for quick installation without building from source.
 
-[![GitHub Release](https://img.shields.io/github/v/release/Sachin-Ananthakrishna/qr-transit-alert?style=for-the-badge&logo=github&label=Latest%20Release)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
+[![GitHub Release](https://img.shields.io/badge/Latest_Release-v1.0.0-blue?style=for-the-badge&logo=github)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
 [![Platform](https://img.shields.io/badge/Platform-Android%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Sachin-Ananthakrishna/qr-transit-alert/releases/tag/v1.0.0)
 
 ### 1. Passenger App (`v1.0.0`)
