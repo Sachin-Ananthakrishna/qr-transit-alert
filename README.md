@@ -241,4 +241,4 @@ This project is part of the published research work:
 ## Contributors
 
 - **[Sachin Ananthakrishna](https://github.com/Sachin-Ananthakrishna)**
-- **[Vighnesh](https://github.com/vighnesh1477)**
+- **[Vighnesh Poojary](https://github.com/vighnesh1477)**
