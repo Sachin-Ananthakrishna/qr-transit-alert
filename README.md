@@ -81,26 +81,26 @@ The Conductor App streamlines ticket issuance, route configuration, and real-tim
 ## How Both Applications Work Together
 
 ```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│                         CONDUCTOR APP                                   │
-│  1. Configures route & stops in Cloud Firestore                         │
-│  2. Generates ticket with destination coordinates in QR code            │
-│  3. Prints physical ticket (optional) via Bluetooth thermal printer     │
-└──────────────────────────────────┬──────────────────────────────────────┘
-                                   │ QR Code Scan
-                                   ▼
-┌─────────────────────────────────────────────────────────────────────────┐
-│                         PASSENGER APP                                   │
-│  4. Scans QR code & displays Digital Ticket                             │
-│  5. Starts low-battery background GPS tracking & live route map         │
-│  6. Within 1 km of destination -> triggers repeating alerts every 30s   │
-└────────────────────────┬───────────────────────────┬────────────────────┘
-                         │ Passenger taps OK         │ No response / Missed
-                         ▼                           ▼
-           ┌──────────────────────────┐  ┌──────────────────────────────┐
-           │ Stops alarms, ends trip, │  │ Missed-stop status synced to │
-           │ updates Firestore status │  │ Cloud Firestore & Conductor  │
-           └──────────────────────────┘  └──────────────────────────────┘
+            ┌─────────────────────────────────────────────────────────────────────────┐
+            │                         CONDUCTOR APP                                   │
+            │  1. Configures route & stops in Cloud Firestore                         │
+            │  2. Generates ticket with destination coordinates in QR code            │
+            │  3. Prints physical ticket (optional) via Bluetooth thermal printer     │
+            └──────────────────────────────────┬──────────────────────────────────────┘
+                                               │ QR Code Scan
+                                               ▼
+            ┌─────────────────────────────────────────────────────────────────────────┐
+            │                         PASSENGER APP                                   │
+            │  4. Scans QR code & displays Digital Ticket                             │
+            │  5. Starts low-battery background GPS tracking & live route map         │
+            │  6. Within 1 km of destination -> triggers repeating alerts every 30s   │
+            └────────────────────────┬───────────────────────────┬────────────────────┘
+                                     │ Passenger taps OK         │ No response / Missed
+                                     ▼                           ▼
+                       ┌──────────────────────────┐  ┌──────────────────────────────┐
+                       │ Stops alarms, ends trip, │  │ Missed-stop status synced to │
+                       │ updates Firestore status │  │ Cloud Firestore & Conductor  │
+                       └──────────────────────────┘  └──────────────────────────────┘
 ```
 
 ---
